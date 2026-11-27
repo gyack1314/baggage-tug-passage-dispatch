@@ -1,0 +1,41 @@
+{
+  "sections": {
+    "W": [
+      0,
+      35
+    ],
+    "E": [
+      35,
+      70
+    ]
+  },
+  "bay": {
+    "point": 35,
+    "useful_m": 5.7
+  },
+  "vehicles": {
+    "t1": {
+      "length": 5
+    },
+    "t2": {
+      "length": 4
+    },
+    "t3": {
+      "length": 7
+    }
+  },
+  "stations": {
+    "west": {
+      "coordinate": -5,
+      "slots": 1
+    },
+    "east": {
+      "coordinate": 75,
+      "slots": 1
+    },
+    "east-aux": {
+      "coordinate": 79,
+      "slots": 1
+    }
+  }
+}
